@@ -1,2 +1,31 @@
-# javanote
-JavaNote - Text-Based Note Taking Application using Java Swing
+# 📝 JavaNote
+
+![JavaNote](3.png)
+
+Полнофункциональное приложение для создания и сохранения текстовых заметок на Java Swing.
+
+## ✨ Особенности
+
+• 📝 Создание заметок  
+• 💾 Сохранение текста в файл  
+• 📂 Открытие сохранённых заметок  
+• 🗑 Очистка текста  
+
+## 🚀 Быстрый запуск
+
+1. Скачать проект  
+2. Открыть в IntelliJ IDEA  
+3. Запустить файл JavaNote.java  
+4. Использовать приложение  
+
+## 📷 Скриншоты
+
+![JavaNote Screenshot](3.png)
+
+## 🛠 Технологии
+
+• Java  
+• Java Swing  
+• AWT  
+• File I/O
+
